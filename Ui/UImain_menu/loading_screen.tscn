@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://cyt0kijwq6xrw"]
+
+[ext_resource type="Script" uid="uid://0pn5bn3h1h0f" path="res://Ui/UImain_menu/loading_screen.gd" id="1_load"]
+[ext_resource type="Texture2D" uid="uid://bb564oidce3a7" path="res://Ui/assets/bg.png" id="2_q0yhy"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q1yje"]
+atlas = ExtResource("2_q0yhy")
+
+[node name="LoadingScreen" type="Control" unique_id=1250870082]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_load")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1624934338]
+layout_mode = 0
+offset_left = -76.0
+offset_top = -89.0
+offset_right = 1258.0
+offset_bottom = 695.0
+texture = SubResource("AtlasTexture_q1yje")

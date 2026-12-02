@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dkje13mfjcmae"]
+
+[ext_resource type="Script" uid="uid://dq0jht1ojtoe" path="res://Ui/UImain_menu/warning_screen.gd" id="1_81ky8"]
+
+[node name="warning_screen" type="Node2D" unique_id=1104797520]
+script = ExtResource("1_81ky8")

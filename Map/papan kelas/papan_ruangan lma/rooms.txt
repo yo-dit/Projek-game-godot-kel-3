@@ -1,0 +1,8 @@
+# Satu baris per papan. Format:  JUDUL | SUBJUDUL
+# Baris yang diawali # diabaikan. Ganti sesuka kamu, lalu jalankan: python3 make_signs.py
+KELAS 1 | Smkn Jaya Jaya
+KELAS 2 | Smkn Jaya Jaya
+PERPUSTAKAAN | Smkn Jaya Jaya
+LAB KOMPUTER | Smkn Jaya Jaya
+RUANG GURU | Smkn Jaya Jaya
+UKS | Smkn Jaya Jaya

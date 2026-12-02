@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cbbx5kfnwisih"
+path="res://.godot/imported/lampu pecah.MP3-1cecb055e47d4ed2fa01d30f8b1a8136.mp3str"
+
+[deps]
+
+source_file="res://Character/Audio/lampu pecah.MP3"
+dest_files=["res://.godot/imported/lampu pecah.MP3-1cecb055e47d4ed2fa01d30f8b1a8136.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

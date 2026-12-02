@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b6pd5i6u8irjw"
+path="res://.godot/imported/kembar mati.mp3-f0a026b7dfb8a5abbf719c1cddae77e4.mp3str"
+
+[deps]
+
+source_file="res://Character/Audio/kembar mati.mp3"
+dest_files=["res://.godot/imported/kembar mati.mp3-f0a026b7dfb8a5abbf719c1cddae77e4.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,554 @@
+[gd_scene format=3 uid="uid://bkcovndpiosjf"]
+
+[ext_resource type="Script" uid="uid://dfqrtgy8tw7fs" path="res://Ui/UImain_menu/main_menu.gd" id="1_5gvum"]
+[ext_resource type="Shader" uid="uid://bmkp3bxdpvfdl" path="res://Ui/UImain_menu/main menu.gdshader" id="2_btgkm"]
+[ext_resource type="Texture2D" uid="uid://car4ujhed4jgv" path="res://Ui/assets/Screenshot 2026-11-05 093012.png" id="2_t5vtw"]
+[ext_resource type="FontFile" uid="uid://lcql6vb54ymw" path="res://Ui/assets/Ghost Shadow.ttf" id="4_cfmtm"]
+[ext_resource type="FontFile" uid="uid://p1o2rrlypptx" path="res://Ui/assets/Stranger back in the Night.ttf" id="5_qrshg"]
+[ext_resource type="Texture2D" uid="uid://byeaxo4tdfno7" path="res://Ui/assets/stroke.png" id="6_nsuim"]
+[ext_resource type="AudioStream" uid="uid://od8rhg4klmus" path="res://Ui/assets/bsAmbience.mp3" id="7_t5vtw"]
+[ext_resource type="AudioStream" uid="uid://baj7ek2lb5ma5" path="res://Ui/assets/normal-click.mp3" id="8_t5vtw"]
+[ext_resource type="AudioStream" uid="uid://s1rhmn0q06fo" path="res://Ui/assets/start-click.mp3" id="9_4646p"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1ce74"]
+atlas = ExtResource("2_t5vtw")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_btgkm"]
+shader = ExtResource("2_btgkm")
+shader_parameter/vignette_strength = 0.25
+shader_parameter/vignette_size = 0.35
+shader_parameter/scanline_size = 4.0
+shader_parameter/scanline_strength = 0.18
+shader_parameter/curvature = 0.06
+shader_parameter/distortion_strength = 0.006
+shader_parameter/distortion_speed = 5.0
+shader_parameter/grain_strength = 0.02
+shader_parameter/grain_speed = 15.0
+shader_parameter/flicker_strength = 0.025
+shader_parameter/flicker_speed = 8.0
+shader_parameter/fog_strength = 0.08
+shader_parameter/fog_speed = 0.025
+shader_parameter/fog_scale = 2.5
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mti6b"]
+texture = ExtResource("6_nsuim")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_65xwo"]
+texture = ExtResource("6_nsuim")
+modulate_color = Color(1, 1, 1, 0.627451)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_r8qnq"]
+texture = ExtResource("6_nsuim")
+modulate_color = Color(1, 1, 1, 0.88235295)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6vnta"]
+texture = ExtResource("6_nsuim")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1ce74"]
+texture = ExtResource("6_nsuim")
+modulate_color = Color(1, 1, 1, 0.627451)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_t0p64"]
+texture = ExtResource("6_nsuim")
+modulate_color = Color(1, 1, 1, 0.88235295)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_uhlbl"]
+texture = ExtResource("6_nsuim")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8rs23"]
+texture = ExtResource("6_nsuim")
+modulate_color = Color(1, 1, 1, 0.627451)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_adnyj"]
+texture = ExtResource("6_nsuim")
+modulate_color = Color(1, 1, 1, 0.88235295)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3e7fk"]
+texture = ExtResource("6_nsuim")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tcgj0"]
+texture = ExtResource("6_nsuim")
+modulate_color = Color(1, 1, 1, 0.627451)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cilax"]
+texture = ExtResource("6_nsuim")
+modulate_color = Color(1, 1, 1, 0.88235295)
+
+[sub_resource type="Animation" id="Animation_bajiw"]
+length = 0.001
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CreditMenu/ColorRect:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(735, -0.2, 0, 0.2, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CreditMenu/ColorRect:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0, -0.2, 0, 0.2, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("OptionMenu/ColorRect:position:x")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(735, -0.2, 0, 0.2, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("OptionMenu/ColorRect:position:y")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0, -0.2, 0, 0.2, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/4/type = "bezier"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Background:position:x")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/5/type = "bezier"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Background:position:y")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+
+[sub_resource type="Animation" id="Animation_qqwyt"]
+resource_name = "popup_close"
+length = 0.4
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CreditMenu/ColorRect:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(735, -0.2, 0, 0.2, 0, 1152, -0.06666667, -69.5, 0, 0),
+"times": PackedFloat32Array(0, 0.4)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CreditMenu/ColorRect:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(0, -0.2, 0, 0.2, 0, 0, -0.06666667, 0, 0, 0),
+"times": PackedFloat32Array(0, 0.4)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("OptionMenu/ColorRect:position:x")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(735, -0.2, 0, 0.2, 0, 1152, -0.06666667, -69.5, 0, 0),
+"times": PackedFloat32Array(0, 0.4)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("OptionMenu/ColorRect:position:y")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(0, -0.2, 0, 0.2, 0, 0, -0.06666667, 0, 0, 0),
+"times": PackedFloat32Array(0, 0.4)
+}
+
+[sub_resource type="Animation" id="Animation_f0j1r"]
+resource_name = "popup_open"
+length = 0.4
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CreditMenu/ColorRect:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(1152, -0.2, 0, 0.2, 0, 735, -0.06666667, 69.5, 0, 0),
+"times": PackedFloat32Array(0, 0.4)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CreditMenu/ColorRect:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(0, -0.2, 0, 0.2, 0, 0, -0.06666667, 0, 0, 0),
+"times": PackedFloat32Array(0, 0.4)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("OptionMenu/ColorRect:position:x")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(1152, -0.2, 0, 0.2, 0, 735, -0.06666667, 69.5, 0, 0),
+"times": PackedFloat32Array(0, 0.4)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("OptionMenu/ColorRect:position:y")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(0, -0.2, 0, 0.2, 0, 0, -0.06666667, 0, 0, 0),
+"times": PackedFloat32Array(0, 0.4)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_iv0vr"]
+_data = {
+&"RESET": SubResource("Animation_bajiw"),
+&"popup_close": SubResource("Animation_qqwyt"),
+&"popup_open": SubResource("Animation_f0j1r")
+}
+
+[sub_resource type="Animation" id="Animation_5gvum"]
+length = 0.001
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Background:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(-97, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Background:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+
+[sub_resource type="Animation" id="Animation_wq7ea"]
+resource_name = "bg_move"
+length = 6.0
+loop_mode = 1
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Background:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 2, 2),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, -97, -0.5, 16.166666, 0, 0, -7.6293945e-06, -0.5, -16.166666, 0, 0),
+"times": PackedFloat32Array(0, 3, 6)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Background:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 2, 2),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, 0, -0.5, 0, 0, 0, 0, -0.5, 0, 0, 0),
+"times": PackedFloat32Array(0, 3, 6)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_btgkm"]
+_data = {
+&"RESET": SubResource("Animation_5gvum"),
+&"bg_move": SubResource("Animation_wq7ea")
+}
+
+[node name="MainMenu" type="Control" unique_id=855713422]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5gvum")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1439905755]
+layout_mode = 0
+offset_left = -97.0
+offset_right = 1823.0
+offset_bottom = 1080.0
+scale = Vector2(0.65, 0.65)
+texture = SubResource("AtlasTexture_1ce74")
+expand_mode = 1
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=589958582]
+material = SubResource("ShaderMaterial_btgkm")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.23921569)
+
+[node name="Title" type="Label" parent="." unique_id=214511134]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 60.0
+offset_top = -163.0
+offset_right = 576.0
+offset_bottom = -78.0
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("4_cfmtm")
+theme_override_font_sizes/font_size = 80
+text = "DUSAT-OUT"
+horizontal_alignment = 1
+
+[node name="MenuOptions" type="VBoxContainer" parent="." unique_id=326309191]
+layout_mode = 0
+offset_left = 115.0
+offset_top = 275.0
+offset_right = 315.0
+offset_bottom = 432.0
+scale = Vector2(2, 2)
+theme_override_constants/separation = -1
+
+[node name="StartButton" type="Button" parent="MenuOptions" unique_id=1536573339]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("5_qrshg")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxTexture_mti6b")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_65xwo")
+theme_override_styles/hover = SubResource("StyleBoxTexture_r8qnq")
+text = "Start"
+icon_alignment = 1
+expand_icon = true
+
+[node name="OptionButton" type="Button" parent="MenuOptions" unique_id=2069203789]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("5_qrshg")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxTexture_6vnta")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_1ce74")
+theme_override_styles/hover = SubResource("StyleBoxTexture_t0p64")
+text = "Option"
+
+[node name="CreditButton" type="Button" parent="MenuOptions" unique_id=1339971390]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("5_qrshg")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxTexture_uhlbl")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_8rs23")
+theme_override_styles/hover = SubResource("StyleBoxTexture_adnyj")
+text = "Credit
+"
+
+[node name="QuitButton" type="Button" parent="MenuOptions" unique_id=1439906367]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("5_qrshg")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxTexture_3e7fk")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_tcgj0")
+theme_override_styles/hover = SubResource("StyleBoxTexture_cilax")
+text = "Quit
+"
+
+[node name="CreditMenu" type="Control" parent="." unique_id=2125163223]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect" type="ColorRect" parent="CreditMenu" unique_id=912480876]
+layout_mode = 0
+offset_left = 735.0
+offset_right = 1155.0
+offset_bottom = 648.0
+color = Color(0.050510764, 0.050510757, 0.050510757, 0.57254905)
+
+[node name="Title" type="Label" parent="CreditMenu/ColorRect" unique_id=1230706755]
+layout_mode = 1
+offset_left = 133.0
+offset_top = 86.0
+offset_right = 1027.0
+offset_bottom = 295.0
+scale = Vector2(0.18390787, 0.119403005)
+theme_override_fonts/font = ExtResource("4_cfmtm")
+theme_override_font_sizes/font_size = 200
+text = "CREDITS"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CreditMenu/ColorRect" unique_id=584416067]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -147.0
+offset_top = -512.0
+offset_right = 153.0
+offset_bottom = -62.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Credits" type="Label" parent="CreditMenu/ColorRect/ScrollContainer" unique_id=1248227295]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("5_qrshg")
+theme_override_font_sizes/font_size = 40
+text = "DUSAT-OUT
+
+DIREKSI & DESAIN
+Ui: Rionaldo Aditya
+Map: Tyara Kasih
+
+PEMROGRAMAN
+Gameplay & Systems: Ambas Elkan, M
+
+AUDIO
+Sound Designer: Tyara Kasih
+Foley Artist:Irna Fauziah. A
+
+
+KONTRIBUSI ASET PIHAK KETIGA
+Asset 3D & Lingkungan: Unity Assets, Itch.io
+
+Audio & Musik: PIXABAY
+
+TERIMAKASIH KHUSUS
+Pak Maul & Bu Annisa
+SMKN 21
+Komunitas Godot Engine Indonesia"
+
+[node name="OptionMenu" type="Control" parent="." unique_id=764760049]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect" type="ColorRect" parent="OptionMenu" unique_id=1270362112]
+layout_mode = 0
+offset_left = 735.0
+offset_right = 1155.0
+offset_bottom = 648.0
+color = Color(0.050510764, 0.050510757, 0.050510757, 0.57254905)
+
+[node name="Title" type="Label" parent="OptionMenu/ColorRect" unique_id=45631873]
+layout_mode = 0
+offset_left = 133.0
+offset_top = 86.0
+offset_right = 1008.0
+offset_bottom = 295.0
+scale = Vector2(0.18390787, 0.119403005)
+theme_override_fonts/font = ExtResource("4_cfmtm")
+theme_override_font_sizes/font_size = 200
+text = "OPTIONS"
+
+[node name="BGMLabel" type="Label" parent="OptionMenu/ColorRect" unique_id=1378066130]
+layout_mode = 0
+offset_left = 133.0
+offset_top = 136.0
+offset_right = 281.0
+offset_bottom = 187.0
+theme_override_fonts/font = ExtResource("5_qrshg")
+theme_override_font_sizes/font_size = 50
+text = "Background Music"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BGMSlider" type="HSlider" parent="OptionMenu/ColorRect" unique_id=1491030193]
+layout_mode = 0
+offset_left = 86.999985
+offset_top = 208.0
+offset_right = 337.0
+offset_bottom = 224.0
+value = 50.0
+
+[node name="SFXLabel" type="Label" parent="OptionMenu/ColorRect" unique_id=2094281003]
+layout_mode = 0
+offset_left = 168.0
+offset_top = 246.0
+offset_right = 256.0
+offset_bottom = 286.0
+theme_override_fonts/font = ExtResource("5_qrshg")
+theme_override_font_sizes/font_size = 40
+text = "Sound Effects"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SFXSlider" type="HSlider" parent="OptionMenu/ColorRect" unique_id=63768558]
+layout_mode = 0
+offset_left = 86.999985
+offset_top = 310.0
+offset_right = 337.0
+offset_bottom = 326.0
+value = 50.0
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1872147324]
+libraries/ = SubResource("AnimationLibrary_iv0vr")
+
+[node name="BackgroundAnimator" type="AnimationPlayer" parent="." unique_id=1662715244]
+libraries/ = SubResource("AnimationLibrary_btgkm")
+
+[node name="BgAmbience" type="AudioStreamPlayer" parent="." unique_id=1917970756]
+stream = ExtResource("7_t5vtw")
+volume_db = 19.185
+autoplay = true
+bus = &"BGM"
+parameters/looping = true
+
+[node name="QuitConfirmation" type="ConfirmationDialog" parent="." unique_id=815289468]
+oversampling_override = 1.0
+title = "Quit Game"
+ok_button_text = "Yes"
+
+[node name="NormalClickSFX" type="AudioStreamPlayer" parent="." unique_id=198441528]
+stream = ExtResource("8_t5vtw")
+volume_db = 15.0
+bus = &"SFX"
+
+[node name="StartClickSFX" type="AudioStreamPlayer" parent="." unique_id=1095130103]
+stream = ExtResource("9_4646p")
+volume_db = 24.0
+bus = &"SFX"

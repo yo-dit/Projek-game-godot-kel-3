@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://vityibie4vwn"
+path="res://.godot/imported/boss maju.mp3-9e0ea35ebc956f9fa41b4932b79cd6da.mp3str"
+
+[deps]
+
+source_file="res://Character/Audio/boss maju.mp3"
+dest_files=["res://.godot/imported/boss maju.mp3-9e0ea35ebc956f9fa41b4932b79cd6da.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

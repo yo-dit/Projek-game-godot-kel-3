@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://d3tgb236v0cn4"
+path="res://.godot/imported/Buka pintu.MP3-c88bb5c7bd8f900570031c0a8ff0a765.mp3str"
+
+[deps]
+
+source_file="res://Map/SFX/Buka pintu/Buka pintu.MP3"
+dest_files=["res://.godot/imported/Buka pintu.MP3-c88bb5c7bd8f900570031c0a8ff0a765.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
